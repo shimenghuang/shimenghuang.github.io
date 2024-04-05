@@ -12,6 +12,7 @@ website:
       - research.qmd
       - software.qmd
       - biography.qmd
+      - blog.qmd
       - contact.qmd
   search: 
     location: navbar

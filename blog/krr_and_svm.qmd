@@ -1,0 +1,16 @@
+---
+title: "Kernel Ridge Regression and Support Vector Machine"
+description: "Some notes"
+author: "Shimeng Huang"
+date: "2023-04-24"
+image: ../img/kernel.png
+categories:
+  - Notes
+  - ML
+---
+
+## Overview
+
+## Centering kernel matrix and the intercept term
+
+[Centering Data- and Kernel Matrices](https://mlai.cs.uni-bonn.de/lecturenotes/ml2r-cn-centeringmatrices.pdf)

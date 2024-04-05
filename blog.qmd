@@ -1,0 +1,12 @@
+---
+title: "Blog"
+listing:
+  contents:
+    - "blog/*.qmd"
+  type: default
+  categories: true
+  sort:
+    - "date"
+    - "title desc"
+---
+

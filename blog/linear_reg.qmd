@@ -1,0 +1,17 @@
+---
+title: "Linear regression with heterogeneity"
+description: "Some notes"
+author: "Shimeng Huang"
+date: "2023-04-24"
+image: ../img/lm_het.png
+categories:
+  - Notes
+  - ML
+---
+
+## The usual assumption of iid data
+
+## OLS solution when data is heterogenous
+
+## SCM perspective: parent set, stable blanket, and Markov blanket
+
