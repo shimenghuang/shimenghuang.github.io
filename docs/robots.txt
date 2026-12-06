@@ -1,1 +1,1 @@
-Sitemap: https://REMOVED_TOKEN@github.com/shimenghuang/shimenghuang.github.io.git/sitemap.xml
+Sitemap: https://shimenghuang.github.io/sitemap.xml
